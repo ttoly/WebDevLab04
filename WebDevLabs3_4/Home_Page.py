@@ -1,4 +1,5 @@
 import streamlit as st
+from pathlib import Path
 
 # Title of App
 st.title("Atlanta Ledger")
@@ -11,9 +12,10 @@ st.subheader("Team 73, Web Development - Section D")
 st.subheader("Emma Norman, Jaeyun Park")
 
 # TODO (optional): Add a group photo to the images folder and show it here, for example:
-st.image("images/emma.JPG")
-st.image("images/JP.jpg")
+BASE_DIR = Path(__file__).resolve().parent
 
+st.image(str(BASE_DIR / "images" / "emma.JPG"))
+st.image(str(BASE_DIR / "images" / "JP.jpg"))
 # Introduction
 # TODO: Write a quick description for all of your pages in this lab below, in the form:
 #       1. **Page Name**: Description
