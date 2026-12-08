@@ -105,4 +105,4 @@ if question:
             print(type(error).__name__, str(error), flush=True)
             st.error(f"Error type: {type(error).__name__}")
             st.error(f"Status code: {getattr(error, 'status_code', 'N/A')}")
-            )
+            
