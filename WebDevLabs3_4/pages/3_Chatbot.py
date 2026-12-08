@@ -102,8 +102,7 @@ if question:
             )
 
         except Exception as error:
-            print(type(error).__name__, str(error))
-            st.error(
-                "Unable to generate a response. "
-                "Check the terminal for details."
+            print(type(error).__name__, str(error), flush=True)
+            st.error(f"Error type: {type(error).__name__}")
+            st.error(f"Status code: {getattr(error, 'status_code', 'N/A')}")
             )
